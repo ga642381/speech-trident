@@ -104,6 +104,7 @@ Please read the [paper](https://arxiv.org/pdf/2504.08528) for more details. You 
 
 | Date    | Model Name     | Paper Title                                                                                                           | Link                                      |
 | ------- | -------------- | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| 2026-12 | Rush-Omni-2B | Rush v0.4 Technical Report (Section 3) | [report](https://github.com/Shiyao-Huang/rush/blob/main/docs/TECHNICAL_REPORT_v0.4.md), [code](https://github.com/Shiyao-Huang/rush), [Hugging Face](https://huggingface.co/swmt/Rush-2B) |
 | 2026-11 | Oruk Fourier 2B | Oruk Fourier 2B: Open-Weights English Speech Recognition Model (Qwen3-ASR, 2.04B, CC BY-NC 4.0) | [Hugging Face](https://huggingface.co/oruk/oruk-fourier-2b), [benchmarks](https://oruk.ai/benchmarks) |
 | 2026-10 | DuplexJev | Batched Speech Decisions Without Decoding: Single-Token Supervision Lets a Frozen LLM Hear Beyond the Transcript | [paper](https://arxiv.org/abs/2610.02638), [code](https://github.com/adventists-ai/duplexjev) |
 | 2025-07 | Audio Flamingo 3 | Audio Flamingo 3: Advancing Audio Intelligence with Fully Open Large Audio Language Models | [paper](https://arxiv.org/abs/2507.08128) |
