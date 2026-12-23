@@ -396,6 +396,7 @@ Coming soon....
 | **Towards Holistic Evaluation of Large Audio-Language Models** | [Link](https://github.com/ckyang1124/LALM-Evaluation-Survey)                              | [Paper](https://arxiv.org/abs/2505.15957)            |
 | **Large Audio Models**                                      | [Link](https://github.com/liusongxiang/Large-Audio-Models)                                    | -                                                   |
 | **Awesome Speech Generation**                               | [Link](https://github.com/kuan2jiu99/Awesome-Speech-Generation)                               | -                                                   |
+| **Voice Agent Benchmark Landscape** (16 Open Speech & Full-Duplex Benchmarks) | [Link](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)                         | [Zenodo DOI](https://doi.org/10.5281/zenodo.25570051) |
 | **Speech Prompts and Adapters**                             | [Link](https://github.com/ga642381/Speech-Prompts-Adapters)                                   | -                                                   |
 | **Codec-SUPERB**                                            | [Link](https://github.com/voidful/Codec-SUPERB)                                               | [Paper](https://arxiv.org/abs/2402.13071)            |
 | **Awesome Neural Programming and Prompting**                | [Link](https://github.com/huckiyang/awesome-neural-reprogramming-prompting)                   | -                                                   |
