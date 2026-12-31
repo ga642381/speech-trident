@@ -395,6 +395,8 @@ Coming soon....
 | :fire: NEW! **Spoken-Dialogue-Model-Survey** | :fire: NEW! [Link](https://github.com/ga642381/Spoken-Dialogue-Model-Survey) | :fire: NEW! [Paper](https://arxiv.org/abs/2603.22267)
 | **Towards Holistic Evaluation of Large Audio-Language Models** | [Link](https://github.com/ckyang1124/LALM-Evaluation-Survey)                              | [Paper](https://arxiv.org/abs/2505.15957)            |
 | **Large Audio Models**                                      | [Link](https://github.com/liusongxiang/Large-Audio-Models)                                    | -                                                   |
+| **AI Music License Provenance Audit (14 Open Models)**      | [Link](https://github.com/cherryyan1987/sunopull-ai-music-license-audit)                      | [Paper](https://doi.org/10.5281/zenodo.25704186)    |
+| **Hybrid AI Music Spectral & Provenance Benchmark (52-Track)** | [Link](https://github.com/cherryyan1987/sunopull-provenance-benchmark)                     | [Paper](https://doi.org/10.5281/zenodo.25472052)    |
 | **Awesome Speech Generation**                               | [Link](https://github.com/kuan2jiu99/Awesome-Speech-Generation)                               | -                                                   |
 | **Speech Prompts and Adapters**                             | [Link](https://github.com/ga642381/Speech-Prompts-Adapters)                                   | -                                                   |
 | **Codec-SUPERB**                                            | [Link](https://github.com/voidful/Codec-SUPERB)                                               | [Paper](https://arxiv.org/abs/2402.13071)            |
